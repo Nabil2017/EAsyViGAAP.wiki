@@ -1,0 +1,3 @@
+# Welcome to the EAsyViGAAP wiki!
+
+Many researchers in the field of bioinformatics who work on the analysis of genome sequencing data find the process of viral genome assembly and annotation, as well as the installation of the required bioinformatics stand-alone tools, to be very challenging and difficult. EAsyViGAAP is an easy-to-use workflow for quality control, assembly, and annotation of complete viral genomes, developed to help researchers overcome these challenges. The repository was created by Prof. Nabil Abid, an assistant professor of Bioinformatics at the High Institute of Biotechnology of Monastir, University of Monastir. He is working on virus evolution and the forces driving its evolution using bioinformatics and biostatistics tools.
